@@ -10,6 +10,7 @@ Some of this is client work for my employer, so client and platform names are le
 | 02 | [AI RFP review and proposal assistant](02-ai-rfp-review-assistant/) | Design for an assistant that pulls requirements from an RFP with exact source quotes, builds a compliance matrix and drafts from approved content only | Azure AI Document Intelligence, Azure AI Search, Azure OpenAI or Claude, SharePoint, Power Automate |
 | 03 | [Outlook AI email triage](03-outlook-ai-email-triage/) | Design for flagging urgent email in an out-of-office mailbox and alerting the backup person | Outlook rules, Power Automate, Azure OpenAI, Teams |
 | 04 | [Work-queue browser bot](04-work-queue-browser-bot/) | A Playwright bot that clears a repetitive manual checking queue and writes the results back through the platform's API | Playwright, Node.js, internal REST APIs, scheduled runs |
+| 05 | [VJump Chrome extension](05-vjump-chrome-extension/) | A dock on every page: open any account in two keystrokes, see its tickets, answer Google Chat, get on-device AI reply suggestions, and stay out of screen shares | Chrome extension (MV3), Gemini Nano, native messaging, Google Workspace MCP, Swift, C#, Claude Code |
 
 You can also find my own open projects on my profile, such as [Vizsta](https://github.com/HemanthKumar-Polineni/vizsta), a pin-based visual review tool, and [Nexus Chatbot](https://github.com/HemanthKumar-Polineni/nexus-chatbot), a real-time chatbot built with Flask and WebSockets.
 
